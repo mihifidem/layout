@@ -1,0 +1,15 @@
+.boton{
+    width: 200px;
+    height: 50px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s, box-shadow 0.3s;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);                       
+}
+.boton:hover {
+    background-color: #0056b3;
+}
