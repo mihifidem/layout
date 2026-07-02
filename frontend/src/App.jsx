@@ -1,35 +1,33 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import './App.css'
+import "./App.css";
+import Card from "./components/Card";
+
+import pato1 from "./assets/img/1.png";
+import pato2 from "./assets/img/2.png";
+import pato3 from "./assets/img/3.png";
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
-    <>
-      <div>
-        <a href="https://vite.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
-      </div>
-      <h1>Vite + React</h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-        <p>
-          Edit <code>src/App.jsx</code> and save to test HMR
-        </p>
-      </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
-    </>
-  )
+    <main className="container">
+      <Card
+        imagen={pato1}
+        titulo="Panadería El Pato Crujiente"
+        descripcion="Especialistas en baguettes y panes artesanales."
+      />
+
+      <Card
+        imagen={pato2}
+        titulo="Duck & Donuts"
+        descripcion="Donuts, croissants y dulces recién horneados."
+      />
+
+      <Card
+        imagen={pato3}
+        titulo="La Panadería del Cuac"
+        descripcion="El único lugar donde el pan viene con cuac incluido."
+      />
+    </main>
+  );
 }
 
-export default App
+export default App;
+
